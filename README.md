@@ -48,9 +48,6 @@ The **Train Ticket Management System** is a comprehensive solution designed to s
 - Revenue statistics.
 - Ticket sales analysis.
 
-
-- M.S. Duong Phi Long
-
 ## Future Enhancements
 - Integration with external payment systems.
 - Mobile application support.
