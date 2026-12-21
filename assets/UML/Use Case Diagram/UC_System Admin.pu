@@ -37,25 +37,92 @@ package "WEB APP" {
 
 
     package "Code & Configuration" {
+        ' --- MANAGE SYSTEM CONFIGURATION ---
         usecase "Manage System Configuration" as UC_ManageConfig
+        usecase "Search Configuration" as UC_ConfigSearch
+        usecase "View Configuration Detail" as UC_ConfigViewDetail
+        usecase "Update Configuration" as UC_ConfigUpdate
+        usecase "Export Configuration" as UC_ConfigExport
+
+        ' --- MANAGE SYSTEM CODE ---
         usecase "Manage System Code" as UC_ManageCode
+        usecase "Search System Code" as UC_CodeSearch
+        usecase "View Code Detail" as UC_CodeViewDetail
+        usecase "Add System Code" as UC_CodeAdd
+        usecase "Update System Code" as UC_CodeUpdate
+        usecase "Delete System Code" as UC_CodeDelete
+        usecase "Export System Code" as UC_CodeExport
     }
 
     package "Metro" {
+        ' --- MANAGE METRO ---
         usecase "Manage Metro" as UC_ManageMetro
+        usecase "Search Metro List" as UC_MetroSearch
+        usecase "View Metro Detail" as UC_MetroViewDetail
+        usecase "Add Metro" as UC_MetroAdd
+        usecase "Update Metro" as UC_MetroUpdate
+        usecase "Delete Metro" as UC_MetroDelete
+        usecase "Export Metro" as UC_MetroExport
+
+        ' --- MANAGE METRO LINE ---
         usecase "Manage Metro Line" as UC_ManageMetroLine
+        usecase "Search Metro Line" as UC_LineSearch
+        usecase "View Line Detail" as UC_LineViewDetail
+        usecase "Add Metro Line" as UC_LineAdd
+        usecase "Update Metro Line" as UC_LineUpdate
+        usecase "Delete Metro Line" as UC_LineDelete
+        usecase "Assign Stations to Line" as UC_LineAssignStation
+        usecase "Export Metro Line" as UC_LineExport
+
+        ' --- MANAGE METRO STATION ---
         usecase "Manage Metro Station" as UC_ManageMetroStation
+        usecase "Search Station List" as UC_StationSearch
+        usecase "View Station Detail" as UC_StationViewDetail
+        usecase "Add Station" as UC_StationAdd
+        usecase "Update Station" as UC_StationUpdate
+        usecase "Delete Station" as UC_StationDelete
+        usecase "Export Station" as UC_StationExport
+
+        ' --- MANAGE SCHEDULE ---
         usecase "Manage Schedule" as UC_ManageSchedule
+        usecase "Search Schedule" as UC_ScheduleSearch
+        usecase "View Schedule Detail" as UC_ScheduleViewDetail
+        usecase "Add Schedule" as UC_ScheduleAdd
+        usecase "Update Schedule" as UC_ScheduleUpdate
+        usecase "Delete Schedule" as UC_ScheduleDelete
+        usecase "Export Schedule" as UC_ScheduleExport
     }
 
     package "Ticket" {
+        ' --- MANAGE TICKET ---
         usecase "Manage Ticket" as UC_ManageTicket
+        usecase "Search Ticket List" as UC_TicketSearch
+        usecase "View Ticket Detail" as UC_TicketViewDetail
+        usecase "Cancel/Refund Ticket" as UC_TicketCancel
+        usecase "Export Ticket" as UC_TicketExport
+
+        ' --- MANAGE FARE POLICY ---
         usecase "Manage Fare Policy" as UC_ManageFare
+        usecase "Search Fare Policy" as UC_FareSearch
+        usecase "View Fare Detail" as UC_FareViewDetail
+        usecase "Add Fare Policy" as UC_FareAdd
+        usecase "Update Fare Policy" as UC_FareUpdate
+        usecase "Delete Fare Policy" as UC_FareDelete
+        usecase "Export Fare Policy" as UC_FareExport
     }
 
     package "Monitoring" {
+        ' --- VIEW DASHBOARD ---
         usecase "View Dashboard" as UC_Dashboard
+        usecase "Filter Dashboard Data" as UC_DashboardFilter
+        usecase "View Ticket & Revenue Statistics" as UC_DashboardRevenue
+        usecase "Export Dashboard Report" as UC_DashboardExport
+
+        ' --- VIEW SYSTEM LOGS ---
         usecase "View System Logs" as UC_Logs
+        usecase "Search System Logs" as UC_LogsSearch
+        usecase "View Log Detail" as UC_LogsViewDetail
+        usecase "Export System Logs" as UC_LogsExport
     }
 
 }
@@ -96,5 +163,76 @@ UC_ManageUser <-- UC_UserExport : <<extend>>
 
 UC_UserSearch <-- UC_UserViewDetail : <<include>>
 UC_UserViewDetail <-- UC_UserUpdate : <<include>>
+
+'--- SYSTEM CONFIGURATION RELATIONSHIPS ---
+UC_ManageConfig <-- UC_ConfigSearch : <<extend>>
+UC_ManageConfig <-- UC_ConfigExport : <<extend>>
+UC_ConfigSearch <-- UC_ConfigViewDetail : <<include>>
+UC_ConfigViewDetail <-- UC_ConfigUpdate : <<include>>
+
+'--- SYSTEM CODE RELATIONSHIPS ---
+UC_ManageCode <-- UC_CodeSearch : <<extend>>
+UC_ManageCode <-- UC_CodeAdd : <<extend>>
+UC_ManageCode <-- UC_CodeDelete : <<extend>>
+UC_ManageCode <-- UC_CodeExport : <<extend>>
+UC_CodeSearch <-- UC_CodeViewDetail : <<include>>
+UC_CodeViewDetail <-- UC_CodeUpdate : <<include>>
+
+'--- METRO RELATIONSHIPS ---
+UC_ManageMetro <-- UC_MetroSearch : <<extend>>
+UC_ManageMetro <-- UC_MetroAdd : <<extend>>
+UC_ManageMetro <-- UC_MetroDelete : <<extend>>
+UC_ManageMetro <-- UC_MetroExport : <<extend>>
+UC_MetroSearch <-- UC_MetroViewDetail : <<include>>
+UC_MetroViewDetail <-- UC_MetroUpdate : <<include>>
+
+'--- METRO LINE RELATIONSHIPS ---
+UC_ManageMetroLine <-- UC_LineSearch : <<extend>>
+UC_ManageMetroLine <-- UC_LineAdd : <<extend>>
+UC_ManageMetroLine <-- UC_LineDelete : <<extend>>
+UC_ManageMetroLine <-- UC_LineExport : <<extend>>
+UC_LineSearch <-- UC_LineViewDetail : <<include>>
+UC_LineViewDetail <-- UC_LineUpdate : <<include>>
+UC_LineViewDetail <-- UC_LineAssignStation : <<include>>
+
+'--- METRO STATION RELATIONSHIPS ---
+UC_ManageMetroStation <-- UC_StationSearch : <<extend>>
+UC_ManageMetroStation <-- UC_StationAdd : <<extend>>
+UC_ManageMetroStation <-- UC_StationDelete : <<extend>>
+UC_ManageMetroStation <-- UC_StationExport : <<extend>>
+UC_StationSearch <-- UC_StationViewDetail : <<include>>
+UC_StationViewDetail <-- UC_StationUpdate : <<include>>
+
+'--- SCHEDULE RELATIONSHIPS ---
+UC_ManageSchedule <-- UC_ScheduleSearch : <<extend>>
+UC_ManageSchedule <-- UC_ScheduleAdd : <<extend>>
+UC_ManageSchedule <-- UC_ScheduleDelete : <<extend>>
+UC_ManageSchedule <-- UC_ScheduleExport : <<extend>>
+UC_ScheduleSearch <-- UC_ScheduleViewDetail : <<include>>
+UC_ScheduleViewDetail <-- UC_ScheduleUpdate : <<include>>
+
+'--- TICKET RELATIONSHIPS ---
+UC_ManageTicket <-- UC_TicketSearch : <<extend>>
+UC_ManageTicket <-- UC_TicketExport : <<extend>>
+UC_TicketSearch <-- UC_TicketViewDetail : <<include>>
+UC_TicketViewDetail <-- UC_TicketCancel : <<extend>>
+
+'--- FARE POLICY RELATIONSHIPS ---
+UC_ManageFare <-- UC_FareSearch : <<extend>>
+UC_ManageFare <-- UC_FareAdd : <<extend>>
+UC_ManageFare <-- UC_FareDelete : <<extend>>
+UC_ManageFare <-- UC_FareExport : <<extend>>
+UC_FareSearch <-- UC_FareViewDetail : <<include>>
+UC_FareViewDetail <-- UC_FareUpdate : <<include>>
+
+'--- DASHBOARD RELATIONSHIPS ---
+UC_Dashboard <-- UC_DashboardFilter : <<extend>>
+UC_Dashboard <-- UC_DashboardRevenue : <<include>>
+UC_Dashboard <-- UC_DashboardExport : <<extend>>
+
+'--- SYSTEM LOGS RELATIONSHIPS ---
+UC_Logs <-- UC_LogsSearch : <<extend>>
+UC_Logs <-- UC_LogsExport : <<extend>>
+UC_LogsSearch <-- UC_LogsViewDetail : <<include>>
 
 @enduml
