@@ -48,20 +48,7 @@ The **Train Ticket Management System** is a comprehensive solution designed to s
 - Revenue statistics.
 - Ticket sales analysis.
 
-## Installation Guide
-1. Clone the repository from GitHub.
-2. Set up the development environment using Visual Studio Code or NetBeans.
-3. Import the project database and establish a connection.
-4. Run the application to access both the customer and administrator interfaces.
 
-## Contributors
-- Le Nguyen Nhat Minh (21522338)
-- Nguyen Thi Thuy Hang (21520822)
-- Hoang Nhat Minh (21522336)
-- Tran Thi Luyen (21521107)
-
-### Instructors:
-- PhD. Cao Thi Nhan
 - M.S. Duong Phi Long
 
 ## Future Enhancements
