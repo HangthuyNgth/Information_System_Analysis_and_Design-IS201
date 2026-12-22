@@ -3,7 +3,8 @@
 ## Overview
 The **Train Ticket Management System** is a comprehensive solution designed to streamline the train ticketing process. This system addresses challenges such as ticket booking, customer management, and train schedule organization. By implementing automated and efficient processes, it enhances the experience for both passengers and administrators.
 
-- [Figma Design Link](https://www.figma.com/proto/nvHgnbiySh2ImqZhKRlRtw/BM-Train-ticket?node-id=1-515&p=f&t=i0mQniVCHe7mv3bw-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A515&show-proto-sidebar=1)
+- [Figma Design Link for Mobile App](https://www.figma.com/proto/YYT5BJMBEmuxzDAWRNmYew/METRO_MANAGEMENT?node-id=25-2&t=1AjfS3K9j9tNzheI-1&scaling=scale-down&content-scaling=fixed&page-id=23%3A2&starting-point-node-id=53%3A432&show-proto-sidebar=1)
+- [Figma Design Link for Website](https://www.figma.com/proto/YYT5BJMBEmuxzDAWRNmYew/METRO_MANAGEMENT?node-id=54-2424&t=plIHjhjkumr0vDmJ-1&scaling=scale-down&content-scaling=fixed&page-id=17%3A3&starting-point-node-id=33%3A37)
 - [Report Link](https://drive.google.com/file/d/1R3XdZ40EFumNQLr6Yf-0mzrJgWzvrc66/view?usp=sharing)
 
 ## Key Features
