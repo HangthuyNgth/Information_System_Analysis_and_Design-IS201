@@ -1,5 +1,3 @@
-# TRAIN TICKET MANAGEMENT SYSTEM
-
 ## Overview
 The **Metro Ticket Management System** is a comprehensive solution designed to streamline the urban railway ticketing and operation process. The system integrates multiple platforms—including a **Mobile App** for passengers, a **Metro Kiosk** for Gate-in/Gate-out, and a **Web Admin Dashboard** for system administrators—to deliver a seamless, automated, and efficient experience.
 - [Report Link](https://drive.google.com/file/d/1R3XdZ40EFumNQLr6Yf-0mzrJgWzvrc66/view?usp=sharing)
