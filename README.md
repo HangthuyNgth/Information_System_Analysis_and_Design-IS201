@@ -7,7 +7,7 @@ The **Metro Ticket Management System** is a comprehensive solution designed to s
 ## Key Features & Functional Modules
 
 ### 1. Customer Portal (Mobile App) [Figma Design Link](https://www.figma.com/proto/YYT5BJMBEmuxzDAWRNmYew/METRO_MANAGEMENT?node-id=25-2&t=1AjfS3K9j9tNzheI-1&scaling=scale-down&content-scaling=fixed&page-id=23%3A2&starting-point-node-id=53%3A432&show-proto-sidebar=1)
-![Customer & Guest Operations](<assets/UML/out/assets/UML/Use Case Diagram/UC_Customer-Guest.png)
+![Customer & Guest Operations](assets/UML/out/assets/UML/Use Case Diagram/UC_System Admin/UC_System Admin.png)
 - **Ticket Management**:
   - Buy tickets and complete payments via the external Payment Gateway.
   - View purchased tickets and display QR codes for gate scanning.
