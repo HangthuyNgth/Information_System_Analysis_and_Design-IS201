@@ -18,7 +18,7 @@ The **Metro Ticket Management System** is a comprehensive solution designed to s
 - **Metro Gate Access**: Scan/tap digital ticket QR codes at the gate.
 
 ### 2. System Administration (Web Admin Dashboard) [Figma Design Link](https://www.figma.com/proto/YYT5BJMBEmuxzDAWRNmYew/METRO_MANAGEMENT?node-id=54-2424&t=plIHjhjkumr0vDmJ-1&scaling=scale-down&content-scaling=fixed&page-id=17%3A3&starting-point-node-id=33%3A37)
-![System Admin Operations](<assets/UML/out/assets/UML/Use Case Diagram/UC_System Admin.png>)
+![System Admin Operations](<assets/UML/out/assets/UML/Use Case Diagram/UC_System Admin/UC_System Admin.png>)
 - **Administrator Management**: Manage menus, roles/authorities, and system users (search, view details, add, update, delete, export).
 - **Code & Configuration**: Manage system configurations and system codes.
 - **Metro Operations**:
