@@ -47,15 +47,7 @@ The **Metro Ticket Management System** is a comprehensive solution designed to s
 - **Payment Gateway**: Handles ticket payments and day-pass deposit refunds.
 - **Metro Gate System**: Validates tickets and cards when passengers enter or exit stations.
 
- 
-## Technologies Used
-- **Design UI/UX**: Figma
-- **Development Tools**: NetBeans, SQL Server, Java
-- **Diagram Design**: Draw.io
-- **Project Management**: Trello, Microsoft Teams, Google Drive
-- **Version Control**: Git/GitHub
 
 ## Future Enhancements
 - Expand real-time notifications for train delays and schedule changes.
-- Support additional e-wallets and contactless payment methods at kiosks and mobile apps.
 - Implement advanced analytics and AI-driven demand forecasting for optimal train scheduling.
