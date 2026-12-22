@@ -59,3 +59,14 @@ The **Metro Ticket Management System** is a comprehensive solution designed to s
 - Expand real-time notifications for train delays and schedule changes.
 - Support additional e-wallets and contactless payment methods at kiosks and mobile apps.
 - Implement advanced analytics and AI-driven demand forecasting for optimal train scheduling.
+
+## 🗺️ System Use Case Diagrams
+
+### 1. Account Management
+![Account Management](./assets/UML/out/assets/UML/Use%20Case%20Diagram/UC_Account.png)
+
+### 2. Customer & Guest Operations
+![Customer & Guest Operations](./assets/UML/out/assets/UML/Use%20Case%20Diagram/UC_Customer-Guest.png)
+
+### 3. System Admin Operations
+![System Admin Operations](./assets/UML/out/assets/UML/Use%20Case%20Diagram/UC_System%20Admin.png)
