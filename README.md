@@ -7,7 +7,7 @@ The **Metro Ticket Management System** is a comprehensive solution designed to s
 ## Key Features & Functional Modules
 
 ### 1. Customer Portal (Mobile App) [Figma Design Link](https://www.figma.com/proto/YYT5BJMBEmuxzDAWRNmYew/METRO_MANAGEMENT?node-id=25-2&t=1AjfS3K9j9tNzheI-1&scaling=scale-down&content-scaling=fixed&page-id=23%3A2&starting-point-node-id=53%3A432&show-proto-sidebar=1)
-![Customer & Guest Operations](./assets/UML/out/assets/UML/Use%20Case%20Diagram/UC_Customer-Guest.png)
+![Customer & Guest Operations](<assets/UML/out/assets/UML/Use Case Diagram/UC_Customer-Guest.png)
 - **Ticket Management**:
   - Buy tickets and complete payments via the external Payment Gateway.
   - View purchased tickets and display QR codes for gate scanning.
@@ -18,7 +18,7 @@ The **Metro Ticket Management System** is a comprehensive solution designed to s
 - **Metro Gate Access**: Scan/tap digital ticket QR codes at the gate.
 
 ### 2. System Administration (Web Admin Dashboard) [Figma Design Link](https://www.figma.com/proto/YYT5BJMBEmuxzDAWRNmYew/METRO_MANAGEMENT?node-id=54-2424&t=plIHjhjkumr0vDmJ-1&scaling=scale-down&content-scaling=fixed&page-id=17%3A3&starting-point-node-id=33%3A37)
-![System Admin Operations](./assets/UML/out/assets/UML/Use%20Case%20Diagram/UC_System%20Admin.png)
+![System Admin Operations](<assets/UML/out/assets/UML/Use Case Diagram/UC_System Admin.png>)
 - **Administrator Management**: Manage menus, roles/authorities, and system users (search, view details, add, update, delete, export).
 - **Code & Configuration**: Manage system configurations and system codes.
 - **Metro Operations**:
@@ -39,7 +39,7 @@ The **Metro Ticket Management System** is a comprehensive solution designed to s
 - **Metro Gate Access**: Scan/tap physical tickets or day pass cards at the gate.
 
 ### Account Management
-![Account Management](./assets/UML/out/assets/UML/Use%20Case%20Diagram/UC_Account.png)
+![Account Management](<assets/UML/out/assets/UML/Use Case Diagram/UC_Account.png)
 - **Customer (Mobile App)**: Register, login, logout, and manage personal profile.
 - **System Admin (Web Admin)**: Login, logout, and manage administrator profile.
 
@@ -59,14 +59,3 @@ The **Metro Ticket Management System** is a comprehensive solution designed to s
 - Expand real-time notifications for train delays and schedule changes.
 - Support additional e-wallets and contactless payment methods at kiosks and mobile apps.
 - Implement advanced analytics and AI-driven demand forecasting for optimal train scheduling.
-
-## 🗺️ System Use Case Diagrams
-
-### 1. Account Management
-![Account Management](./assets/UML/out/assets/UML/Use%20Case%20Diagram/UC_Account.png)
-
-### 2. Customer & Guest Operations
-![Customer & Guest Operations](./assets/UML/out/assets/UML/Use%20Case%20Diagram/UC_Customer-Guest.png)
-
-### 3. System Admin Operations
-![System Admin Operations](./assets/UML/out/assets/UML/Use%20Case%20Diagram/UC_System%20Admin.png)
